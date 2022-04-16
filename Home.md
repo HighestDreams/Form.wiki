@@ -1,3 +1,8 @@
+# How to send forms to the player
+```PHP
+$player->sendForm(new YourFormClass());
+```
+
 # How to add images to the forms
 You can only add images to the <strong>simple form</strong> buttons, The image can be url OR path like below:
 ```PHP
